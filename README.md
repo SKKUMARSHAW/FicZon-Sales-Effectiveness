@@ -102,9 +102,13 @@ The selected threshold prioritizes identifying High Potential leads while acknow
 - Perform chronological validation using recent data.
 - Optimize the classification threshold using actual business costs.
 
-## Data Privacy
+## Dataset Availability
 
-The original customer dataset and database credentials are not publicly shared due to data privacy considerations.
+The original dataset was obtained from a MySQL database provided for academic project purposes.
+
+Due to data privacy and confidentiality considerations, the original dataset and database credentials are not included in this repository.
+
+The notebook contains the analytical methodology, visualizations, model evaluation results and business recommendations for reference.
 
 ## Conclusion
 
